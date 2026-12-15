@@ -1,0 +1,59 @@
+{
+  "primary_F_excluded": {
+    "rows_used": 7,
+    "n": {
+      "Female": 4,
+      "Male": 3
+    },
+    "mean": {
+      "Female": 73.25,
+      "Male": 70.0
+    },
+    "sd": {
+      "Female": 1.707825127659933,
+      "Male": 2.0
+    },
+    "mean_difference_F_minus_M": 3.25,
+    "ci": [
+      -0.7412729484770066,
+      7.241272948477007
+    ],
+    "t": 2.263009527424072,
+    "df": 3.990093635500068,
+    "p_value": 0.08655824545018663,
+    "hedges_g": 1.4952965770959976
+  },
+  "sensitivity_F_as_Female": {
+    "rows_used": 8,
+    "n": {
+      "Female": 5,
+      "Male": 3
+    },
+    "mean": {
+      "Female": 72.4,
+      "Male": 70.0
+    },
+    "sd": {
+      "Female": 2.4083189157584592,
+      "Male": 2.0
+    },
+    "mean_difference_F_minus_M": 2.4000000000000057,
+    "ci": [
+      -1.6413608500345598,
+      6.441360850034571
+    ],
+    "t": 1.5199211913147002,
+    "df": 5.0736697014762955,
+    "p_value": 0.18816882147993072,
+    "hedges_g": 0.9151909766682064
+  },
+  "comparison": {
+    "same_sign": true,
+    "ci_excludes_zero": {
+      "primary": false,
+      "sensitivity": false
+    },
+    "difference_change_sensitivity_minus_primary": -0.8499999999999943,
+    "conclusion_unchanged": true
+  }
+}

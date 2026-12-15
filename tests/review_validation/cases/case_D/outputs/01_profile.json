@@ -1,0 +1,113 @@
+{
+  "source": {
+    "source": "tests/review_validation/data/two_sections.csv",
+    "format": "csv",
+    "encoding": "utf-8-sig"
+  },
+  "n_rows": 30,
+  "n_columns": 3,
+  "columns": {
+    "student": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "n_unique": 30
+    },
+    "section": {
+      "dtype": "str",
+      "kind": "categorical",
+      "n_unique": 2
+    },
+    "score": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "n_unique": 20
+    }
+  },
+  "missing": {
+    "student": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "section": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "score": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    }
+  },
+  "duplicates": {
+    "n_extra_copies": 0,
+    "rows_involved": [],
+    "id_cols": [
+      "student"
+    ],
+    "id_rows_involved": []
+  },
+  "descriptives": {
+    "student": {
+      "n": 30,
+      "mean": 15.5,
+      "sd": 8.803408430829505,
+      "min": 1,
+      "q1": 8.25,
+      "median": 15.5,
+      "q3": 22.75,
+      "max": 30
+    },
+    "score": {
+      "n": 30,
+      "mean": 73.6,
+      "sd": 7.7664175383062135,
+      "min": 58,
+      "q1": 68.0,
+      "median": 72.5,
+      "q3": 78.75,
+      "max": 87
+    }
+  },
+  "outliers_iqr": {
+    "student": {
+      "n_used": 30,
+      "q1": 8.25,
+      "q3": 22.75,
+      "iqr": 14.5,
+      "lower_fence": -13.5,
+      "upper_fence": 44.5,
+      "n_outliers": 0,
+      "rows": [],
+      "values": []
+    },
+    "score": {
+      "n_used": 30,
+      "q1": 68.0,
+      "q3": 78.75,
+      "iqr": 10.75,
+      "lower_fence": 51.875,
+      "upper_fence": 94.875,
+      "n_outliers": 0,
+      "rows": [],
+      "values": []
+    }
+  },
+  "frequencies": {
+    "section": {
+      "A": 15,
+      "B": 15
+    }
+  },
+  "label_variants": {},
+  "group_sizes": {
+    "section": {
+      "sizes": {
+        "A": 15,
+        "B": 15
+      },
+      "n_missing_label": 0,
+      "imbalance_ratio": 1.0
+    }
+  },
+  "flags": [],
+  "note": "Flags are potential problems for a person to review. No observations were modified or removed."
+}

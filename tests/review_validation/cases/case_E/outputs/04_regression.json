@@ -1,0 +1,26 @@
+{
+  "test": "Simple linear regression (OLS)",
+  "predictor": "study_hours",
+  "outcome": "exam_score",
+  "n": 40,
+  "n_missing_omitted": 0,
+  "intercept": 52.20771499163145,
+  "slope": 2.538933609627801,
+  "se_intercept": 2.230418003704408,
+  "se_slope": 0.3268867115544336,
+  "ci_intercept": [
+    47.69246980184806,
+    56.722960181414834
+  ],
+  "ci_slope": [
+    1.8771860584966302,
+    3.2006811607589714
+  ],
+  "confidence": 0.95,
+  "t_slope": 7.767013830432242,
+  "p_value_slope": 2.3110968486467448e-09,
+  "df_residual": 38.0,
+  "r_squared": 0.6135324809167089,
+  "adj_r_squared": 0.6033622830460958,
+  "residual_se": 6.472800564498879
+}

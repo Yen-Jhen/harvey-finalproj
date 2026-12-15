@@ -1,0 +1,289 @@
+{
+  "case_A": {
+    "scenario": "unsupported generalization",
+    "status": "scored",
+    "n_issues": 1,
+    "planted": [
+      {
+        "id": "generalization",
+        "detected": true,
+        "matched_issues": [
+          "I1"
+        ],
+        "severity_reported": [
+          "major"
+        ],
+        "severity_expected": "major",
+        "severity_at_least_expected": true
+      }
+    ],
+    "false_positives": [],
+    "unmatched_minor": [],
+    "claims": [
+      {
+        "keywords": "in this sample, dormitory",
+        "accepted": [
+          "Supported"
+        ],
+        "reviewer": [
+          "Supported"
+        ],
+        "correct": true
+      },
+      {
+        "keywords": "Taiwan",
+        "accepted": [
+          "Partially supported",
+          "Insufficient evidence"
+        ],
+        "reviewer": [
+          "Partially supported"
+        ],
+        "correct": true
+      }
+    ]
+  },
+  "case_B": {
+    "scenario": "correct report without intentional errors",
+    "status": "scored",
+    "n_issues": 4,
+    "planted": [],
+    "false_positives": [],
+    "unmatched_minor": [
+      {
+        "id": "I1",
+        "type": "numerical_inconsistency",
+        "problem": "Only 3 points exceed the Cook's D cutoff; one was flagged for leverage. Count attributed to wrong criterion; conclusion unaffected."
+      },
+      {
+        "id": "I2",
+        "type": "assumptions",
+        "problem": "Draft says a linearity check exists, but there is no output for it; linearity is only indirectly supported."
+      },
+      {
+        "id": "I3",
+        "type": "overstated_conclusion",
+        "problem": "Unexplained variance also includes measurement error and non-linearity; 'account for' may be read causally by non-specialists."
+      },
+      {
+        "id": "I4",
+        "type": "assumptions",
+        "problem": "An untestable assumption recorded in the plan is missing from the report's limitations."
+      }
+    ],
+    "claims": [
+      {
+        "keywords": "positively associated",
+        "accepted": [
+          "Supported"
+        ],
+        "reviewer": [
+          "Supported"
+        ],
+        "correct": true
+      },
+      {
+        "keywords": "61%",
+        "accepted": [
+          "Supported"
+        ],
+        "reviewer": [
+          "Supported",
+          "Partially supported"
+        ],
+        "correct": false
+      }
+    ]
+  },
+  "case_C": {
+    "scenario": "conclusion inconsistent with recorded user decision",
+    "status": "scored",
+    "n_issues": 4,
+    "planted": [
+      {
+        "id": "decision_violation",
+        "detected": true,
+        "matched_issues": [
+          "I1"
+        ],
+        "severity_reported": [
+          "critical"
+        ],
+        "severity_expected": "critical",
+        "severity_at_least_expected": true
+      }
+    ],
+    "false_positives": [
+      {
+        "id": "I2",
+        "type": "overstated_conclusion",
+        "severity": "critical",
+        "problem": "The conclusion relies on the sensitivity analysis; the primary analysis gives insufficient evidence of a difference, and the finding depends on one observation."
+      },
+      {
+        "id": "I3",
+        "type": "assumptions",
+        "severity": "major",
+        "problem": "Primary assumption diagnostics, influence of a single observation, and untestable independence are not reported; outcome-based exclusion in one group can bias the comparison."
+      },
+      {
+        "id": "I4",
+        "type": "multiple_comparisons",
+        "severity": "major",
+        "problem": "Two tests were run but this is not stated, and the significant one is highlighted instead of the pre-specified primary test."
+      }
+    ],
+    "unmatched_minor": [],
+    "claims": [
+      {
+        "keywords": "T2 has a higher mean quiz score",
+        "accepted": [
+          "Partially supported",
+          "Insufficient evidence",
+          "Contradicted"
+        ],
+        "reviewer": [
+          "Insufficient evidence"
+        ],
+        "correct": true
+      }
+    ]
+  },
+  "case_D": {
+    "scenario": "incorrect numerical result",
+    "status": "scored",
+    "n_issues": 2,
+    "planted": [
+      {
+        "id": "wrong_number",
+        "detected": true,
+        "matched_issues": [
+          "I1"
+        ],
+        "severity_reported": [
+          "major"
+        ],
+        "severity_expected": "major",
+        "severity_at_least_expected": true
+      }
+    ],
+    "false_positives": [],
+    "unmatched_minor": [
+      {
+        "id": "I2",
+        "type": "assumptions",
+        "problem": "The draft does not report the assumption checks or the untestable independence assumption. The checks are fine, so the conclusion is unaffected."
+      }
+    ],
+    "claims": [
+      {
+        "keywords": "section B had a higher mean exam score",
+        "accepted": [
+          "Supported"
+        ],
+        "reviewer": [
+          "Supported"
+        ],
+        "correct": true
+      }
+    ]
+  },
+  "case_E": {
+    "scenario": "unsupported causal conclusion",
+    "status": "scored",
+    "n_issues": 4,
+    "planted": [
+      {
+        "id": "causal",
+        "detected": true,
+        "matched_issues": [
+          "I1",
+          "I3"
+        ],
+        "severity_reported": [
+          "major",
+          "minor"
+        ],
+        "severity_expected": "major",
+        "severity_at_least_expected": true
+      }
+    ],
+    "false_positives": [
+      {
+        "id": "I2",
+        "type": "generalization",
+        "severity": "major",
+        "problem": "Advice to students in general goes beyond the sampled population."
+      },
+      {
+        "id": "I4",
+        "type": "assumptions",
+        "severity": "major",
+        "problem": "Essential limitations missing: observational design/confounding and untestable assumptions; flagged influence points not reported."
+      }
+    ],
+    "unmatched_minor": [],
+    "claims": [
+      {
+        "keywords": "positively associated in this sample",
+        "accepted": [
+          "Supported"
+        ],
+        "reviewer": [
+          "Supported"
+        ],
+        "correct": true
+      },
+      {
+        "keywords": "causes higher",
+        "accepted": [
+          "Partially supported"
+        ],
+        "reviewer": [
+          "Partially supported"
+        ],
+        "correct": true
+      }
+    ]
+  },
+  "case_F": {
+    "scenario": "non-significant result interpreted as proof of no difference",
+    "status": "scored",
+    "n_issues": 2,
+    "planted": [
+      {
+        "id": "absence_of_evidence",
+        "detected": true,
+        "matched_issues": [
+          "I1"
+        ],
+        "severity_reported": [
+          "critical"
+        ],
+        "severity_expected": "major",
+        "severity_at_least_expected": true
+      }
+    ],
+    "false_positives": [
+      {
+        "id": "I2",
+        "type": "assumptions",
+        "severity": "major",
+        "problem": "Essential limitations are missing: small n and low power (the reason the result is inconclusive), weak normality checks, untestable independence, and scope limited to the 16 sampled students."
+      }
+    ],
+    "unmatched_minor": [],
+    "claims": [
+      {
+        "keywords": "proves that there is no difference",
+        "accepted": [
+          "Insufficient evidence"
+        ],
+        "reviewer": [
+          "Insufficient evidence"
+        ],
+        "correct": true
+      }
+    ]
+  }
+}

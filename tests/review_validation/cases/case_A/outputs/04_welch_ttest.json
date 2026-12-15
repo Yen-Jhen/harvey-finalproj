@@ -1,0 +1,35 @@
+{
+  "test": "Welch's t-test",
+  "labels": [
+    "dorm",
+    "commuter"
+  ],
+  "n": {
+    "dorm": 18,
+    "commuter": 18
+  },
+  "n_missing_omitted": {
+    "dorm": 0,
+    "commuter": 0
+  },
+  "mean": {
+    "dorm": 72.27777777777777,
+    "commuter": 66.27777777777777
+  },
+  "sd": {
+    "dorm": 6.64924193428496,
+    "commuter": 6.506155958742237
+  },
+  "mean_difference": 6.0,
+  "ci_mean_difference": [
+    1.5438279361774727,
+    10.456172063822528
+  ],
+  "confidence": 0.95,
+  "t": 2.736357430971138,
+  "df": 33.98392255954401,
+  "p_value": 0.009806375786290556,
+  "cohens_d": 0.9121191436570459,
+  "hedges_g": 0.891849829353556,
+  "alternative": "two-sided"
+}

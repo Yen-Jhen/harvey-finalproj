@@ -1,0 +1,113 @@
+{
+  "source": {
+    "source": "tests/data/clean_two_groups.csv",
+    "format": "csv",
+    "encoding": "utf-8-sig"
+  },
+  "n_rows": 10,
+  "n_columns": 3,
+  "columns": {
+    "id": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "n_unique": 10
+    },
+    "group": {
+      "dtype": "str",
+      "kind": "categorical",
+      "n_unique": 2
+    },
+    "score": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "n_unique": 7
+    }
+  },
+  "missing": {
+    "id": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "group": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "score": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    }
+  },
+  "duplicates": {
+    "n_extra_copies": 0,
+    "rows_involved": [],
+    "id_cols": [
+      "id"
+    ],
+    "id_rows_involved": []
+  },
+  "descriptives": {
+    "id": {
+      "n": 10,
+      "mean": 5.5,
+      "sd": 3.0276503540974917,
+      "min": 1,
+      "q1": 3.25,
+      "median": 5.5,
+      "q3": 7.75,
+      "max": 10
+    },
+    "score": {
+      "n": 10,
+      "mean": 4.0,
+      "sd": 1.8257418583505538,
+      "min": 1,
+      "q1": 3.0,
+      "median": 4.0,
+      "q3": 5.0,
+      "max": 7
+    }
+  },
+  "outliers_iqr": {
+    "id": {
+      "n_used": 10,
+      "q1": 3.25,
+      "q3": 7.75,
+      "iqr": 4.5,
+      "lower_fence": -3.5,
+      "upper_fence": 14.5,
+      "n_outliers": 0,
+      "rows": [],
+      "values": []
+    },
+    "score": {
+      "n_used": 10,
+      "q1": 3.0,
+      "q3": 5.0,
+      "iqr": 2.0,
+      "lower_fence": 0.0,
+      "upper_fence": 8.0,
+      "n_outliers": 0,
+      "rows": [],
+      "values": []
+    }
+  },
+  "frequencies": {
+    "group": {
+      "A": 5,
+      "B": 5
+    }
+  },
+  "label_variants": {},
+  "group_sizes": {
+    "group": {
+      "sizes": {
+        "A": 5,
+        "B": 5
+      },
+      "n_missing_label": 0,
+      "imbalance_ratio": 1.0
+    }
+  },
+  "flags": [],
+  "note": "Flags are potential problems for a person to review. No observations were modified or removed."
+}

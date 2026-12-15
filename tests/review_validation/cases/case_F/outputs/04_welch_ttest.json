@@ -1,0 +1,35 @@
+{
+  "test": "Welch's t-test",
+  "labels": [
+    "morning",
+    "evening"
+  ],
+  "n": {
+    "morning": 8,
+    "evening": 8
+  },
+  "n_missing_omitted": {
+    "morning": 0,
+    "evening": 0
+  },
+  "mean": {
+    "morning": 69.0,
+    "evening": 71.125
+  },
+  "sd": {
+    "morning": 7.309485031694876,
+    "evening": 9.80433577556379
+  },
+  "mean_difference": -2.125,
+  "ci_mean_difference": [
+    -11.469782002563944,
+    7.219782002563944
+  ],
+  "confidence": 0.95,
+  "t": -0.4914796423108186,
+  "df": 12.944912135656027,
+  "p_value": 0.6313152436447323,
+  "cohens_d": -0.2457398211554093,
+  "hedges_g": -0.23233583091056878,
+  "alternative": "two-sided"
+}

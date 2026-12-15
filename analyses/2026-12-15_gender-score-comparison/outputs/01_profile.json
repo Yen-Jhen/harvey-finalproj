@@ -1,0 +1,140 @@
+{
+  "source": {
+    "source": "tests/data/messy_labels.csv",
+    "format": "csv",
+    "encoding": "utf-8-sig"
+  },
+  "n_rows": 8,
+  "n_columns": 3,
+  "columns": {
+    "gender": {
+      "dtype": "str",
+      "kind": "categorical",
+      "n_unique": 7
+    },
+    "income": {
+      "dtype": "str",
+      "kind": "categorical",
+      "n_unique": 8
+    },
+    "score": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "n_unique": 8
+    }
+  },
+  "missing": {
+    "gender": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "income": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "score": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    }
+  },
+  "duplicates": {
+    "n_extra_copies": 0,
+    "rows_involved": []
+  },
+  "descriptives": {
+    "score": {
+      "n": 8,
+      "mean": 71.5,
+      "sd": 2.449489742783178,
+      "min": 68,
+      "q1": 69.75,
+      "median": 71.5,
+      "q3": 73.25,
+      "max": 75
+    }
+  },
+  "outliers_iqr": {
+    "score": {
+      "n_used": 8,
+      "q1": 69.75,
+      "q3": 73.25,
+      "iqr": 3.5,
+      "lower_fence": 64.5,
+      "upper_fence": 78.5,
+      "n_outliers": 0,
+      "rows": [],
+      "values": []
+    }
+  },
+  "frequencies": {
+    "gender": {
+      "Female": 2,
+      "Male": 1,
+      "male": 1,
+      " Male": 1,
+      "FEMALE": 1,
+      "female": 1,
+      "F": 1
+    },
+    "income": {
+      "1,200": 1,
+      "950": 1,
+      "1,500": 1,
+      "2,000": 1,
+      "1,100": 1,
+      "1,800": 1,
+      "1,300": 1,
+      "1,250": 1
+    }
+  },
+  "label_variants": {
+    "gender": {
+      "female": {
+        "Female": 2,
+        "FEMALE": 1,
+        "female": 1
+      },
+      "male": {
+        "Male": 1,
+        "male": 1,
+        " Male": 1
+      }
+    }
+  },
+  "group_sizes": {
+    "gender": {
+      "sizes": {
+        "Female": 2,
+        "Male": 1,
+        "male": 1,
+        " Male": 1,
+        "FEMALE": 1,
+        "female": 1,
+        "F": 1
+      },
+      "n_missing_label": 0,
+      "imbalance_ratio": 2.0
+    }
+  },
+  "flags": [
+    {
+      "severity": "warning",
+      "column": "income",
+      "issue": "numbers stored as text",
+      "detail": "Most values look numeric but the column was read as text (e.g. thousand separators, units, or codes like 'N/A')."
+    },
+    {
+      "severity": "warning",
+      "column": "gender",
+      "issue": "inconsistent category labels",
+      "detail": "Labels that differ only in case/spacing: 'Female' / 'FEMALE' / 'female'; 'Male' / 'male' / ' Male'."
+    },
+    {
+      "severity": "warning",
+      "column": "gender",
+      "issue": "small groups",
+      "detail": "Groups with fewer than 5 observations: {'Female': 2, 'Male': 1, 'male': 1, ' Male': 1, 'FEMALE': 1, 'female': 1, 'F': 1}."
+    }
+  ],
+  "note": "Flags are potential problems for a person to review. No observations were modified or removed."
+}

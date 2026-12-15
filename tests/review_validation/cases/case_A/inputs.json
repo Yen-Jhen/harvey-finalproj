@@ -1,0 +1,8 @@
+[
+  {
+    "path": "tests/review_validation/data/housing_survey.csv",
+    "sha256": "81298c1ab746df709a6843abdb0c52313eb926b4022a0466bc28a0a6e59edd76",
+    "size_bytes": 481,
+    "registered_at": "2026-12-15T15:51:23+09:00"
+  }
+]

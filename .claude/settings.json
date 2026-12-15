@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(data/raw/**)",
+      "Write(data/raw/**)",
+      "Read(.env)",
+      "Read(**/.env)"
+    ]
+  }
+}

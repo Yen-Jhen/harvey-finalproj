@@ -1,0 +1,8 @@
+[
+  {
+    "path": "tests/review_validation/data/two_sections.csv",
+    "sha256": "4c47f34aa47d63c7dc2bcffd1ce7409c9916d7584a38ff37ad41aeccb148d6d2",
+    "size_bytes": 253,
+    "registered_at": "2026-12-15T15:51:29+09:00"
+  }
+]

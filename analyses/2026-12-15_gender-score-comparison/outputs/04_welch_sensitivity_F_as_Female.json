@@ -1,0 +1,35 @@
+{
+  "test": "Welch's t-test",
+  "labels": [
+    "Female",
+    "Male"
+  ],
+  "n": {
+    "Female": 5,
+    "Male": 3
+  },
+  "n_missing_omitted": {
+    "Female": 0,
+    "Male": 0
+  },
+  "mean": {
+    "Female": 72.4,
+    "Male": 70.0
+  },
+  "sd": {
+    "Female": 2.4083189157584592,
+    "Male": 2.0
+  },
+  "mean_difference": 2.4000000000000057,
+  "ci_mean_difference": [
+    -1.6413608500345598,
+    6.441360850034571
+  ],
+  "confidence": 0.95,
+  "t": 1.5199211913147002,
+  "df": 5.0736697014762955,
+  "p_value": 0.18816882147993072,
+  "cohens_d": 1.0524696231684374,
+  "hedges_g": 0.9151909766682064,
+  "alternative": "two-sided"
+}

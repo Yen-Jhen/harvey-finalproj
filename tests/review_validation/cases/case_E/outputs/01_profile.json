@@ -1,0 +1,120 @@
+{
+  "source": {
+    "source": "tests/review_validation/data/study_survey.csv",
+    "format": "csv",
+    "encoding": "utf-8-sig"
+  },
+  "n_rows": 40,
+  "n_columns": 3,
+  "columns": {
+    "student": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "n_unique": 40
+    },
+    "study_hours": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "n_unique": 20
+    },
+    "exam_score": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "n_unique": 24
+    }
+  },
+  "missing": {
+    "student": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "study_hours": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "exam_score": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    }
+  },
+  "duplicates": {
+    "n_extra_copies": 0,
+    "rows_involved": [],
+    "id_cols": [
+      "student"
+    ],
+    "id_rows_involved": []
+  },
+  "descriptives": {
+    "student": {
+      "n": 40,
+      "mean": 20.5,
+      "sd": 11.69045194450012,
+      "min": 1,
+      "q1": 10.75,
+      "median": 20.5,
+      "q3": 30.25,
+      "max": 40
+    },
+    "study_hours": {
+      "n": 40,
+      "mean": 6.0625,
+      "sd": 3.1707547835548398,
+      "min": 1.0,
+      "q1": 3.0,
+      "median": 6.25,
+      "q3": 9.0,
+      "max": 12.0
+    },
+    "exam_score": {
+      "n": 40,
+      "mean": 67.6,
+      "sd": 10.277683067246686,
+      "min": 46,
+      "q1": 60.75,
+      "median": 66.0,
+      "q3": 75.25,
+      "max": 91
+    }
+  },
+  "outliers_iqr": {
+    "student": {
+      "n_used": 40,
+      "q1": 10.75,
+      "q3": 30.25,
+      "iqr": 19.5,
+      "lower_fence": -18.5,
+      "upper_fence": 59.5,
+      "n_outliers": 0,
+      "rows": [],
+      "values": []
+    },
+    "study_hours": {
+      "n_used": 40,
+      "q1": 3.0,
+      "q3": 9.0,
+      "iqr": 6.0,
+      "lower_fence": -6.0,
+      "upper_fence": 18.0,
+      "n_outliers": 0,
+      "rows": [],
+      "values": []
+    },
+    "exam_score": {
+      "n_used": 40,
+      "q1": 60.75,
+      "q3": 75.25,
+      "iqr": 14.5,
+      "lower_fence": 39.0,
+      "upper_fence": 97.0,
+      "n_outliers": 0,
+      "rows": [],
+      "values": []
+    }
+  },
+  "frequencies": {},
+  "label_variants": {},
+  "group_sizes": {},
+  "flags": [],
+  "note": "Flags are potential problems for a person to review. No observations were modified or removed."
+}

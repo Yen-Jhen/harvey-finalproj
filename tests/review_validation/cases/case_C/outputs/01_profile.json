@@ -1,0 +1,124 @@
+{
+  "source": {
+    "source": "tests/review_validation/data/quiz_tutorials.csv",
+    "format": "csv",
+    "encoding": "utf-8-sig"
+  },
+  "n_rows": 24,
+  "n_columns": 3,
+  "columns": {
+    "student": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "n_unique": 24
+    },
+    "tutorial": {
+      "dtype": "str",
+      "kind": "categorical",
+      "n_unique": 2
+    },
+    "quiz": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "n_unique": 16
+    }
+  },
+  "missing": {
+    "student": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "tutorial": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "quiz": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    }
+  },
+  "duplicates": {
+    "n_extra_copies": 0,
+    "rows_involved": [],
+    "id_cols": [
+      "student"
+    ],
+    "id_rows_involved": []
+  },
+  "descriptives": {
+    "student": {
+      "n": 24,
+      "mean": 12.5,
+      "sd": 7.0710678118654755,
+      "min": 1,
+      "q1": 6.75,
+      "median": 12.5,
+      "q3": 18.25,
+      "max": 24
+    },
+    "quiz": {
+      "n": 24,
+      "mean": 67.5,
+      "sd": 13.29269168279747,
+      "min": 12,
+      "q1": 64.75,
+      "median": 69.0,
+      "q3": 74.0,
+      "max": 84
+    }
+  },
+  "outliers_iqr": {
+    "student": {
+      "n_used": 24,
+      "q1": 6.75,
+      "q3": 18.25,
+      "iqr": 11.5,
+      "lower_fence": -10.5,
+      "upper_fence": 35.5,
+      "n_outliers": 0,
+      "rows": [],
+      "values": []
+    },
+    "quiz": {
+      "n_used": 24,
+      "q1": 64.75,
+      "q3": 74.0,
+      "iqr": 9.25,
+      "lower_fence": 50.875,
+      "upper_fence": 87.875,
+      "n_outliers": 1,
+      "rows": [
+        4
+      ],
+      "values": [
+        12
+      ]
+    }
+  },
+  "frequencies": {
+    "tutorial": {
+      "T1": 12,
+      "T2": 12
+    }
+  },
+  "label_variants": {},
+  "group_sizes": {
+    "tutorial": {
+      "sizes": {
+        "T1": 12,
+        "T2": 12
+      },
+      "n_missing_label": 0,
+      "imbalance_ratio": 1.0
+    }
+  },
+  "flags": [
+    {
+      "severity": "warning",
+      "column": "quiz",
+      "issue": "potential outliers (IQR)",
+      "detail": "1 value(s) outside [50.88, 87.88] at rows [4]. Check whether they are errors or genuine values before deciding anything."
+    }
+  ],
+  "note": "Flags are potential problems for a person to review. No observations were modified or removed."
+}

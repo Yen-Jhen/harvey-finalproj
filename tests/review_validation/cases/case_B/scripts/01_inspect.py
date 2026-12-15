@@ -1,0 +1,30 @@
+"""01_inspect.py — profile the dataset (no changes).
+
+Analysis: case_B/ (reviewer-validation case, synthetic data)
+Decisions applied: none
+"""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[5]          # project root
+sys.path.insert(0, str(ROOT))
+if Path.cwd().resolve() != ROOT:
+    sys.exit("Run this script from the project root.")
+
+from harvey_tools import checks, profile, stats  # noqa: E402,F401
+
+OUT = Path(__file__).resolve().parents[1] / "outputs"
+OUT.mkdir(exist_ok=True)
+DATA = "tests/review_validation/data/study_survey.csv"
+
+
+def save(name, result, text=None):
+    (OUT / f"{name}.json").write_text(json.dumps(result, indent=2, default=str), encoding="utf-8")
+    (OUT / f"{name}.md").write_text(text if text is not None else stats.format_result(result),
+                                     encoding="utf-8")
+
+
+df = profile.load_data(DATA)
+prof = profile.profile_dataset(df, group_cols=[], id_cols=["student"])
+save("01_profile", prof, profile.format_profile(prof))

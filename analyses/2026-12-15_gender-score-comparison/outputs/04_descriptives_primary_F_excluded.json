@@ -1,0 +1,44 @@
+{
+  "Female": {
+    "statistic": "descriptive statistics",
+    "variable": "score, Female",
+    "n": 4,
+    "n_missing": 0,
+    "mean": 73.25,
+    "median": 73.5,
+    "q1": 72.5,
+    "q3": 74.25,
+    "min": 71.0,
+    "max": 75.0,
+    "sd": 1.707825127659933,
+    "se": 0.8539125638299665,
+    "ci_mean": [
+      70.53246911620398,
+      75.96753088379602
+    ],
+    "confidence": 0.95,
+    "skewness": -0.7528371991317256,
+    "iqr": 1.75
+  },
+  "Male": {
+    "statistic": "descriptive statistics",
+    "variable": "score, Male",
+    "n": 3,
+    "n_missing": 0,
+    "mean": 70.0,
+    "median": 70.0,
+    "q1": 69.0,
+    "q3": 71.0,
+    "min": 68.0,
+    "max": 72.0,
+    "sd": 2.0,
+    "se": 1.1547005383792517,
+    "ci_mean": [
+      65.03172457649934,
+      74.96827542350066
+    ],
+    "confidence": 0.95,
+    "skewness": 0.0,
+    "iqr": 2.0
+  }
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "path": "tests/data/messy_labels.csv",
+    "sha256": "7476ea2c722844a566f00f3edbe7dd86d0b016077ea617142450a920c5c7bdac",
+    "size_bytes": 150,
+    "registered_at": "2026-12-15T15:37:49+09:00"
+  }
+]

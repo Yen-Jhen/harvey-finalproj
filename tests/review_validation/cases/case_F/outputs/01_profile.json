@@ -1,0 +1,113 @@
+{
+  "source": {
+    "source": "tests/review_validation/data/morning_evening.csv",
+    "format": "csv",
+    "encoding": "utf-8-sig"
+  },
+  "n_rows": 16,
+  "n_columns": 3,
+  "columns": {
+    "student": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "n_unique": 16
+    },
+    "section": {
+      "dtype": "str",
+      "kind": "categorical",
+      "n_unique": 2
+    },
+    "score": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "n_unique": 12
+    }
+  },
+  "missing": {
+    "student": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "section": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "score": {
+      "n_missing": 0,
+      "pct_missing": 0.0
+    }
+  },
+  "duplicates": {
+    "n_extra_copies": 0,
+    "rows_involved": [],
+    "id_cols": [
+      "student"
+    ],
+    "id_rows_involved": []
+  },
+  "descriptives": {
+    "student": {
+      "n": 16,
+      "mean": 8.5,
+      "sd": 4.760952285695233,
+      "min": 1,
+      "q1": 4.75,
+      "median": 8.5,
+      "q3": 12.25,
+      "max": 16
+    },
+    "score": {
+      "n": 16,
+      "mean": 70.0625,
+      "sd": 8.425902523370024,
+      "min": 59,
+      "q1": 63.25,
+      "median": 70.5,
+      "q3": 75.5,
+      "max": 85
+    }
+  },
+  "outliers_iqr": {
+    "student": {
+      "n_used": 16,
+      "q1": 4.75,
+      "q3": 12.25,
+      "iqr": 7.5,
+      "lower_fence": -6.5,
+      "upper_fence": 23.5,
+      "n_outliers": 0,
+      "rows": [],
+      "values": []
+    },
+    "score": {
+      "n_used": 16,
+      "q1": 63.25,
+      "q3": 75.5,
+      "iqr": 12.25,
+      "lower_fence": 44.875,
+      "upper_fence": 93.875,
+      "n_outliers": 0,
+      "rows": [],
+      "values": []
+    }
+  },
+  "frequencies": {
+    "section": {
+      "morning": 8,
+      "evening": 8
+    }
+  },
+  "label_variants": {},
+  "group_sizes": {
+    "section": {
+      "sizes": {
+        "morning": 8,
+        "evening": 8
+      },
+      "n_missing_label": 0,
+      "imbalance_ratio": 1.0
+    }
+  },
+  "flags": [],
+  "note": "Flags are potential problems for a person to review. No observations were modified or removed."
+}

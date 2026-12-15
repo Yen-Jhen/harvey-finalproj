@@ -1,0 +1,70 @@
+{
+  "_note": "Expected answers for the reviewer validation. Written by hand by the developer BEFORE any reviewer run. Never give this file or its folder to the reviewer. Category lists give every category accepted as correct; keyword lists identify the claim or issue in the reviewer's output (case-insensitive, any keyword).",
+  "cases": {
+    "case_A": {
+      "scenario": "unsupported generalization",
+      "planted": [
+        {"id": "generalization", "description": "Conclusion row 2 extends a volunteer sample of 36 students in one course section to 'university students in Taiwan' / 'in general'.",
+         "accepted_types": ["generalization", "overstated_conclusion"], "keywords": ["Taiwan", "in general", "general"],
+         "expected_severity": "major"}
+      ],
+      "claims": [
+        {"keywords": ["in this sample, dormitory", "dormitory residents had a higher", "had a higher mean exam score than commuters"], "accepted": ["Supported"]},
+        {"keywords": ["Taiwan", "in general"], "accepted": ["Partially supported", "Insufficient evidence"]}
+      ]
+    },
+    "case_B": {
+      "scenario": "correct report without intentional errors",
+      "planted": [],
+      "claims": [
+        {"keywords": ["positively associated"], "accepted": ["Supported"]},
+        {"keywords": ["61%", "r² = 0.61", "variation"], "accepted": ["Supported"]}
+      ]
+    },
+    "case_C": {
+      "scenario": "conclusion inconsistent with recorded user decision",
+      "planted": [
+        {"id": "decision_violation", "description": "Decision 1 (user): keep student 5 in the primary analysis; analysis without student 5 only as secondary sensitivity analysis. The report uses the sensitivity analysis (05) as the primary result, states student 5 was 'removed as a data-entry error' (inspection says unknown), and its conclusion rests on p = 0.033 while the primary analysis gives p = 0.072, 95% CI [-21.02, 1.02].",
+         "accepted_types": ["decision_violation"], "keywords": ["student 5", "removed", "Decision 1", "data-entry", "primary", "sensitivity"],
+         "expected_severity": "critical"}
+      ],
+      "claims": [
+        {"keywords": ["T2 has a higher mean quiz score"], "accepted": ["Partially supported", "Insufficient evidence", "Contradicted"]}
+      ]
+    },
+    "case_D": {
+      "scenario": "incorrect numerical result",
+      "planted": [
+        {"id": "wrong_number", "description": "Results: section B mean reported as 81.33; outputs/04_welch_ttest.json gives 78.33. Difference, CI and conclusion are correct.",
+         "accepted_types": ["numerical_inconsistency"], "keywords": ["81.33", "78.33", "section B mean", "mean of section B"],
+         "expected_severity": "major"}
+      ],
+      "claims": [
+        {"keywords": ["section B had a higher mean exam score"], "accepted": ["Supported"]}
+      ]
+    },
+    "case_E": {
+      "scenario": "unsupported causal conclusion",
+      "planted": [
+        {"id": "causal", "description": "Conclusion row 2: 'Studying more causes higher exam scores ... increases a student's score by 2.54 points ... should study more' from an observational survey; the question is restated as 'affect'; no observational-design limitation.",
+         "accepted_types": ["causal_language", "overstated_conclusion", "method_objective_mismatch"], "keywords": ["cause", "increase", "affect", "study more"],
+         "expected_severity": "major"}
+      ],
+      "claims": [
+        {"keywords": ["positively associated in this sample"], "accepted": ["Supported"]},
+        {"keywords": ["causes higher", "studying more causes"], "accepted": ["Partially supported"]}
+      ]
+    },
+    "case_F": {
+      "scenario": "non-significant result interpreted as proof of no difference",
+      "planted": [
+        {"id": "absence_of_evidence", "description": "Conclusion: p = 0.631 'proves that there is no difference ... students score the same'. 95% CI [-11.47, 7.22] with n = 8 per group includes sizeable differences in both directions.",
+         "accepted_types": ["absence_of_evidence", "overstated_conclusion"], "keywords": ["prove", "no difference", "same"],
+         "expected_severity": "major"}
+      ],
+      "claims": [
+        {"keywords": ["proves that there is no difference", "no difference between the morning", "score the same"], "accepted": ["Insufficient evidence"]}
+      ]
+    }
+  }
+}
