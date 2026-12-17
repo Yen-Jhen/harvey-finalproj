@@ -331,3 +331,16 @@ Choose the Skill from the request itself:
   the review independent in the way a different person would be (Section 10).
   The review's effectiveness was validated on controlled synthetic cases only
   (`tests/review_validation/`).
+
+## 14. Coding and Validation
+
+Before writing, debugging or refactoring code, read and follow
+[rules/coding.md](rules/coding.md) and [rules/validation.md](rules/validation.md).
+For analysis, apply the analysis checks in the validation guide as part of
+execution and review. For implementation and refactoring requests, use the
+corresponding checks without creating a full analysis folder solely for a
+code change. Direct questions retain the lightweight workflow in §2.
+
+Define success before editing. Preserve human decision authority (§6),
+data integrity (§7), reproducibility (§8) and the existing review process
+(§13). Report failed or skipped checks explicitly.
